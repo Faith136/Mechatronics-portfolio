@@ -21,20 +21,19 @@ export default function Footer() {
         />
       </svg>
 
-      <div className="mx-auto max-w-5xl px-80 py-4">
-        <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:justify-between sm:text-left">
+      <div className="mx-auto max-w-5xl px-6 py-6 sm:px-8 lg:px-12">
+        <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:justify-between sm:text-left">
           {/* signature */}
-          <div>
-            <p className="flex items-center gap-2 text-sm font-medium text-slate-700">
+          <div className="w-full sm:w-auto">
+            <p className="inline-flex items-center justify-center gap-2 text-sm font-medium text-slate-200 sm:justify-start">
               <Cog size={16} className="text-blue-500" />
               Built with mechanisms, circuits, and a little code.
             </p>
-            <p className="mt-1 text-xs px-12 text-slate-400">
+            <p className="mt-2 text-xs text-slate-400 sm:mt-1">
               © {year} M.O.E — Mechatronics Engineer
             </p>
           </div>
-
-         </div>
+        </div>
       </div>
     </footer>
   );
