@@ -1,4 +1,4 @@
-import Footer from "./components/Footer";
+//import Footer from "./components/Footer";
 import Navbar from "./components/Navbar"
 //import ProjectGrid from "./components/ProjectGrid";
 import Projects from "./projects/page";
@@ -35,7 +35,7 @@ automation, embedded systems, and robotics..
        
       
       </main>
-    <Footer/>
+    
     </>
   );
 }
