@@ -1,135 +1,170 @@
-
 import { Project } from "../types/project";
 
 export const projects: Project[] = [
   {
-    slug: "courage-rover",
-    title: "Courage Rover",
-    description: "A BioBot lunar rover designed to support two EVA crew on an 8 hour sortie",
+    slug: "stm32-onewire-driver",
+    title: "STM32 OneWire Driver (DS18B20)",
+    description:
+      "A custom OneWire driver developed from scratch using Embedded C for interfacing with the DS18B20 temperature sensor.",
     coverImage: "/images/projects/image.png",
 
-    // Detailed project information
-    year: "2020",
-    role: "Mechanical Design Engineer",
-    category: "Robotics / Lunar Exploration",
+    year: "2025",
+    role: "Embedded Systems Engineer",
+    category: "Embedded Systems / Firmware",
 
     overview:
-      "The Courage Rover is a BioBot lunar rover designed to support two EVA crew on an 8 hour sortie. The project focused on developing a capable robotic platform for lunar exploration and crew support.",
+      "Developed a OneWire driver from scratch using Embedded C for communication with the DS18B20 temperature sensor.",
 
     challenge:
-      "The primary challenge was developing a rover capable of supporting two EVA crew members while operating in the demanding conditions associated with lunar exploration.",
+      "The project required implementing the OneWire communication protocol at the firmware level and ensuring reliable communication with the DS18B20 temperature sensor.",
 
     designProcess:
-      "The design process involved identifying mission requirements, developing mechanical concepts, creating CAD models, evaluating design alternatives, and refining the rover architecture through an iterative engineering process.",
+      "The driver was developed from scratch using Embedded C. The implementation included the required OneWire communication and ROM commands followed by temperature conversion.",
 
-    mechanicalDesign:
-      "The mechanical design focused on the rover structure, mobility system, payload capacity, and mechanisms required to support the mission objectives.",
+    implementation:
+      "Implemented OneWire ROM commands and temperature conversion functionality using Embedded C on an STM32 platform.",
 
     testing:
-      "The rover design was evaluated against the requirements established for the mission, with attention given to mobility, mechanical performance, and the ability to support the intended crew operations.",
+      "Validated the timing of the OneWire communication using an oscilloscope.",
 
     results:
-      "The resulting Courage Rover concept provided a platform designed to support two EVA crew members during an 8 hour lunar sortie.",
+      "Successfully developed and validated a custom OneWire driver for the DS18B20 temperature sensor.",
 
     tools: [
-      "CAD",
-      "Mechanical Design",
-      "Robotics",
-      "Prototyping",
+      "Embedded C",
+      "STM32",
+      "DS18B20",
+      "OneWire",
+      "Oscilloscope",
     ],
 
     images: [
-      "/images/projects/image.png",
-      "/images/projects/image.png",
       "/images/projects/image.png",
     ],
   },
 
   {
-    slug: "cubert-2",
-    title: "Cubert 2.0",
-    description: "A Rubik's cube solving robot",
+    slug: "stm32-freertos-project",
+    title: "STM32 FreeRTOS Project",
+    description:
+      "A multitasking firmware application developed using FreeRTOS with task scheduling, synchronization, and modular architecture.",
     coverImage: "/images/projects/image.png",
 
-    // Detailed project information
-    year: "2020",
-    role: "Mechanical Design Engineer",
-    category: "Robotics",
+    year: "2025",
+    role: "Embedded Systems Engineer",
+    category: "Embedded Systems / Real-Time Systems",
 
     overview:
-      "Cubert 2.0 is a Rubik's cube solving robot designed to automatically manipulate and solve a Rubik's cube.",
+      "Built a multitasking firmware application using FreeRTOS to demonstrate real-time task management and modular embedded software architecture.",
 
     challenge:
-      "The main challenge was designing a mechanical system capable of securely holding and manipulating the Rubik's cube while allowing the robot to perform the movements required to solve it.",
+      "The project focused on implementing a reliable multitasking firmware architecture capable of managing multiple tasks while maintaining synchronization between them.",
 
     designProcess:
-      "The project involved developing the mechanical architecture, designing individual components, creating CAD models, assembling the system, and refining the design through testing and iteration.",
+      "The firmware was structured around FreeRTOS tasks and synchronization mechanisms, with a modular architecture used to organize the application.",
 
-    mechanicalDesign:
-      "The mechanical design focused on the cube manipulation mechanism, structural components, component placement, and the integration of the mechanical system with the robot's electronics and control system.",
+    implementation:
+      "Implemented task scheduling, synchronization, and a modular firmware architecture using FreeRTOS.",
 
     testing:
-      "The prototype was tested through repeated cube manipulation and solving operations to evaluate the reliability and accuracy of the mechanical system.",
+      "Tested the firmware application to verify task execution, scheduling, and synchronization between system components.",
 
     results:
-      "The completed Cubert 2.0 system demonstrated the ability to mechanically manipulate a Rubik's cube as part of an automated solving process.",
+      "Built a functional multitasking firmware application demonstrating the use of FreeRTOS for real-time embedded systems.",
 
     tools: [
-      "CAD",
-      "3D Printing",
-      "Robotics",
-      "Electronics",
+      "Embedded C",
+      "STM32",
+      "FreeRTOS",
+      "STM32CubeIDE",
     ],
 
     images: [
-      "/images/projects/image.png",
-      "/images/projects/image.png",
       "/images/projects/image.png",
     ],
   },
 
   {
-    slug: "spooky-eyes",
-    title: "Spooky Eyes",
-    description: "A spooky Halloween themed animatronic",
+    slug: "intelligent-battery-optimization-system",
+    title: "Intelligent Battery Optimization System",
+    description:
+      "An embedded battery monitoring platform integrating voltage, current, and temperature sensing.",
     coverImage: "/images/projects/image.png",
 
-    // Detailed project information
-    year: "2020",
-    role: "Mechanical Design Engineer",
-    category: "Animatronics / Robotics",
+    year: "2025",
+    role: "Embedded Systems Engineer",
+    category: "Embedded Systems / Energy Management",
 
     overview:
-      "Spooky Eyes is a Halloween themed animatronic project designed to create an interactive mechanical character with expressive eye movement.",
+      "Designed an intelligent embedded battery monitoring platform for monitoring key battery parameters.",
 
     challenge:
-      "The challenge was creating a compact mechanical system capable of producing controlled and repeatable eye movements while maintaining the appearance and character of the Halloween themed animatronic.",
+      "The system required integration of multiple sensing parameters to provide information about battery operating conditions.",
 
     designProcess:
-      "The design process included developing the mechanical movement concept, designing the required components, creating the supporting structure, assembling the mechanism, and testing the movement.",
+      "The system was designed around the integration of voltage, current, and temperature sensing within an embedded monitoring platform.",
 
-    mechanicalDesign:
-      "The mechanical design focused on the mechanisms responsible for controlling the movement of the animatronic eyes and integrating those mechanisms into the overall character structure.",
+    implementation:
+      "Integrated voltage, current, and temperature sensing into an embedded battery monitoring system.",
 
     testing:
-      "The animatronic mechanism was tested to ensure that the eye movements were consistent, responsive, and mechanically reliable.",
+      "The monitoring platform was evaluated using the integrated voltage, current, and temperature measurements.",
 
     results:
-      "The completed Spooky Eyes project produced an interactive Halloween themed animatronic capable of controlled eye movement.",
+      "Developed an embedded battery monitoring platform capable of integrating voltage, current, and temperature sensing.",
 
     tools: [
-      "CAD",
-      "Mechanical Design",
-      "3D Printing",
-      "Electronics",
-      "Prototyping",
+      "Embedded C",
+      "STM32",
+      "Sensors",
+      "Battery Monitoring",
     ],
 
     images: [
       "/images/projects/image.png",
-      "/images/projects/image.png",
+    ],
+  },
+
+  {
+    slug: "automatic-changeover-system",
+    title: "Automatic Changeover System",
+    description:
+      "An embedded automatic power transfer system with GSM communication, sensors, and actuator control.",
+    coverImage: "/images/projects/image.png",
+
+    year: "2023",
+    role: "Embedded Systems Engineer",
+    category: "Embedded Systems / Industrial IoT",
+
+    overview:
+      "Designed an embedded automatic power transfer system incorporating GSM communication, sensors, and actuator control.",
+
+    challenge:
+      "The system required automatic power transfer while providing communication capabilities and integrating sensors and actuators for monitoring and control.",
+
+    designProcess:
+      "The system was designed by integrating an embedded controller with sensors, actuators, and GSM communication capabilities.",
+
+    implementation:
+      "Integrated sensors, microcontrollers, actuators, and GSM communication to enable automatic power transfer, monitoring, and remote communication.",
+
+    testing:
+      "The system was tested to evaluate automatic power transfer, sensor integration, actuator control, and GSM communication.",
+
+    results:
+      "Developed an embedded automatic power transfer system with GSM communication, sensor integration, and actuator control.",
+
+    tools: [
+      "Embedded C",
+      "Microcontrollers",
+      "GSM",
+      "Sensors",
+      "Actuators",
+      "IoT",
+    ],
+
+    images: [
       "/images/projects/image.png",
     ],
   },
 ];
-
